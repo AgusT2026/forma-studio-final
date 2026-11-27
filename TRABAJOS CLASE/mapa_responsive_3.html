@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Condiment&family=Courgette&family=Jersey+20&family=Jersey+25&display=swap" rel="stylesheet">
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+	</script>
+
+	<script>
+		$(document).ready(function(){
+
+		$("#c1").on({
+		  mouseenter: function(){
+		    $("#contenido1").show();
+		    $("#contenido_base").hide();
+		  },
+		  mouseleave: function(){
+		    $("#contenido1").hide();
+		    $("#contenido_base").show();
+		  }
+		});
+
+		$("#c2").on({
+		  mouseenter: function(){
+		    $("#contenido2").show();
+		    $("#contenido_base").hide();
+		  },
+		  mouseleave: function(){
+		    $("#contenido2").hide();
+		    $("#contenido_base").show();
+		  }
+		});
+		$("#c3").on({
+		  mouseenter: function(){
+		    $("#contenido3").show();
+		    $("#contenido_base").hide();
+		  },
+		  mouseleave: function(){
+		    $("#contenido3").hide();
+		    $("#contenido_base").show();
+		  }
+		});
+		$("#c4").on({
+		  mouseenter: function(){
+		    $("#contenido4").show();
+		    $("#contenido_base").hide();		    
+		  },
+		  mouseleave: function(){
+		    $("#contenido4").hide();
+		    $("#contenido_base").show();
+		  }
+		});
+
+		
+		  
+		});
+
+	</script>
+
+	<style type="text/css">
+
+		*{
+			box-sizing: border-box;
+			padding: 0px;
+			margin: 0px;
+		}
+		
+		html, body{
+			height: 100%;
+		}
+
+		header{
+			width: 100%;
+			height: 50px;
+			background-color: orange;
+		}
+
+		footer{
+			width: 100%;
+			height: 10%;
+			background-color: black;
+			clear: both;
+		}
+
+		footer h1{
+			padding: 12px;
+			font-size: 20px;
+			color: whitesmoke;
+		}
+	
+		section{
+			width: 70%;
+			height: 80%;
+			background-color: grey;
+			float: left;
+		}
+		aside{
+			width: 30%;
+			height: 80%;
+			background-color: darkgrey;
+			float: right;
+			position: relative;
+		}
+
+		#contenedor{
+			width: 90%;
+			height: 90%;
+			background-color: purple;
+			background-image: url("mapa1.jpg");
+			background-position: center;
+			background-repeat: no-repeat;
+			background-size: cover;
+ 			/*  background-size: 100%;    
+ 			background-size: contain;*/
+			position: relative;
+			margin: auto;
+			margin-top: 20px;
+			border-radius: 10px;
+		}
+		#area1{
+			width: 40px;
+			height: 40px;
+			position: absolute;
+			
+			background-color: red;
+			opacity: 0.7;
+			border-radius: 50px;
+			cursor: pointer;
+		}
+		#area2{
+			width: 40px;
+			height: 40px;
+			position: absolute;
+			bottom: 5%;
+		    left: 39%;
+			background-color: orange;
+			opacity: 0.8;
+			border-radius: 50px;
+			cursor: pointer;
+		}
+
+
+		#contenido_base{
+			width: 90%;
+			height: 90%;
+			margin: auto;
+			margin-top: 20px;
+			background-color: #444;
+			border-radius: 10px;
+			color: white;
+			overflow: auto;
+
+		}
+		#contenido_base h1{
+			color: whitesmoke;
+		}
+
+		#contenido1{
+			width: 90%;
+			height: 90%;
+			margin: auto;
+			margin-top: 20px;
+			background-color: orange;
+			display:none;
+			border-radius: 10px;
+			overflow: auto;
+
+		}
+
+		.imagen_tipo{
+			width:90%;
+			height: 90px;
+			margin:auto;
+			margin-bottom: 10px;
+			border-radius: 8px;
+			background-position: center;
+			background-repeat: no-repeat;
+  			background-size: cover;
+		}
+		#imagen_fauna{
+			background-image: url("fauna1.jpg");
+		}
+		#imagen_flora{
+			background-image: url("flora1.jpg");
+		}
+		#imagen_historia{
+			background-image: url("historia1.jpg");
+		}
+		#imagen_interesante{
+			background-image: url("interesante1.jpg");
+		}
+		#contenido2{
+			width: 90%;
+			height: 90%;
+			margin: auto;
+			margin-top: 20px;
+			background-color: lightgreen;
+			color: green;
+			display:none;
+			border-radius: 10px;
+
+		}
+
+		#contenido3{
+			width: 90%;
+			height: 90%;
+			margin: auto;
+			margin-top: 20px;
+			background-color: lightcoral;
+			color: purple;
+			display:none;
+			border-radius: 10px;
+		}
+
+		#contenido4{
+			width: 90%;
+			height: 90%;
+			margin: auto;
+			margin-top: 20px;
+			background-color: #8866D4;
+			color: white;
+			display:none;
+			border-radius: 10px;
+
+		}
+
+		#lugar1{
+			width: 40%;
+			position: absolute;
+			top: 20%;
+		    left: 50%;
+			background-color: lightskyblue;
+			color:black;
+			display:none;
+			border: 1px solid orange;
+			border-radius: 10px;
+		}
+
+		#lugar2{
+			width: 40%;
+			position: absolute;
+			bottom: 5%;
+		    left: 50%;
+			background-color: lightskyblue;
+			color: white;
+			display:none;
+			color:black;
+			border: 1px solid orange;
+			border-radius: 10px;
+
+		}
+		#prende{
+			width: 3%;
+			height: 10px;
+			font-family: courier;
+			font-size: 8px;
+			font-weight: 400;
+			color: white;
+			text-align: center;
+			padding: 2px;
+			position: absolute;
+			top: 3%;
+		    right: 3%;
+			background-color: red;
+			opacity: 0.8;
+			border-radius: 2px;
+			cursor: pointer;
+		}
+
+		#apaga{
+			width: 3%;
+			height: 10px;
+			font-family: courier;
+			font-size: 8px;
+			font-weight: 400;
+			color: white;
+			text-align: center;
+			padding: 2px;
+			position: absolute;
+			top: 3%;
+		    right: 10%;
+			background-color: green;
+			opacity: 0.8;
+			border-radius: 2px;
+			cursor: pointer;
+		}
+
+		h1{
+			font-size: 30px;
+			font-family: "Jersey 25", sans-serif;
+  			font-weight: 400;
+  			font-style: normal;
+  			padding: 10px;
+  			text-align: center;
+  			color:#333;
+		}
+		p{
+			font-size: 12px;
+			font-family: "Courier";
+  			font-weight: 400;
+  			font-style: normal;
+  			padding: 0px 10px 10px 10px;
+		}
+		.centrar {
+		  text-align: center;
+		  position: absolute;
+		  top: 50%;
+		  left: 50%;
+		  transform: translate(-50%, -50%);
+		  color: white;
+		}
+
+		/*----------------------TOOLTIPS----------------*/
+		.tooltip {
+		  position: relative;
+		  display: inline-block;
+		  border-bottom: 1px dotted black;
+		}
+
+		.tooltip .tooltiptext {
+		  visibility: hidden;
+		  background-color: black;
+		  color: #fff;
+		  font-size: 10px;
+		  font-family: verdana;
+		  text-align: center;
+		  border-radius: 4px;
+		  padding: 5px 0;
+
+		  /* Position the tooltip */
+		  position: absolute;
+		  z-index: 1;
+		}
+
+		.tooltip:hover .tooltiptext {
+		  visibility: visible;
+		}
+
+
+/*----------------estilos de botones jQuery--------*/
+		#cuadros{
+			width: 302px;
+			height: 26px;
+			margin:auto;
+			border: 1px solid #ccc;
+			background-color: #333;
+		}
+		.cuadritos{
+			width: 70px;
+			height: 20px;
+			margin: 2px;
+			float: left;
+		}
+
+		#c1{
+			background-color: orange;
+		}
+
+		#c2{
+			background-color: lightgreen;
+		}
+
+		#c3{
+			background-color: lightpink;
+		}
+
+		#c4{
+
+			background-color: #8866D4;
+		}
+
+		#cuadros p{
+			font-family: "Jersey 25", sans-serif;
+  			font-weight: 400;
+			font-size: 13px;
+			padding: 1px;
+			line-height: 20px;
+			text-align: center;
+		}
+
+		/*--------------------REGLAS DE MEDIOS-------------------*/
+		@media screen and (max-width: 940px) {
+				p{ font-size: 12px; }
+				h1{ font-size: 20px; }
+				#prende, #apaga{ font-size: 8px; }
+				section, aside{
+					width:100%;
+					height: 50%;
+				}
+				#contenedor{
+					margin-top: 10px ;
+				}
+
+				#contenido1, #contenido2, #contenido3, #contenido4
+				{
+					margin-top: 10px ;
+				}
+
+		}
+
+		@media screen and (max-width: 600px) {
+				p{ font-size: 11px; }
+				h1{ font-size: 18px; }
+				#prende, #apaga{ font-size: 6px; }
+
+
+		}
+	</style>
+</head>
+<body>
+
+	<header>
+		<h1>MAPA INTERACTIVO</h1>
+		
+	</header>
+	<section>		
+
+		<div id="contenedor">
+			<div id="cuadros">
+				<div id="c1" class="cuadritos"><p>FAUNA</p></div>
+				<div id="c2" class="cuadritos"><p>FLORA</p></div>
+				<div id="c3" class="cuadritos"><p>HISTORIA</p></div>
+				<div id="c4" class="cuadritos"><p>INTERESANTE</p></div>
+			</div>
+
+			<div id="prende" class="tooltip" onclick="encendido(this.id)">ON
+			<span class="tooltiptext">Prende</span></div>
+
+
+			<div id="apaga"  class="tooltip" onclick="encendido(this.id)">OFF
+			<span class="tooltiptext">Apaga</span></div>
+
+			<div id="area1" onmouseover="mouseOver(this.id)" onmouseout="mouseOut(this.id)">
+			
+			</div>
+			<div id="area2" onmouseover="mouseOver(this.id)" onmouseout="mouseOut(this.id)">
+			
+			</div>
+			<div id="lugar1"> 
+				<h1>Tacuarembó</h1>
+				<p>Tacuarembó es una ciudad de Uruguay, capital del departamento del mismo nombre, conocida por ser un centro comercial y cultural de la región, con una economía basada en la ganadería, la forestación y la producción energética renovable. Se encuentra a orillas del río Tacuarembó Chico y se caracteriza por su herencia gaucha e indígena, lo que se refleja en su rica cultura. </p>
+			</div>
+			<div id="lugar2"> 
+				<h1>San Gregorio de Polanco</h1>
+				<p>San Gregorio de Polanco es una ciudad balnearia uruguaya del departamento de Tacuarembó, conocida como la "Península Dorada" por sus playas de arena sobre el Río Negro. Es famosa por ser la sede del primer Museo Abierto de Artes Visuales de Latinoamérica, que exhibe murales en las paredes de la ciudad. </p>
+			</div>
+		</div>
+
+	</section>
+
+	<aside>
+		
+	<div id="contenido_base"> 
+		<h1>Interactúa con el mapa.</h1>
+
+		
+		<p>Pasa con el mouse sobre los botones y aparecerá la unidad de contenidos correspondiente. Si haces mouse out, sales de la zona del botón, se apaga esa unidad de contenidos. </p>
+
+	</div>
+	<div id="contenido1"> 
+		<h1>FAUNA</h1>
+
+		<div  class="imagen_tipo" id="imagen_fauna">
+		</div>
+		
+		<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
+		<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
+		<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
+
+	</div>
+	<div id="contenido2"> 
+		<h1>FLORA</h1>
+		<div  class="imagen_tipo" id="imagen_flora">
+		</div>
+
+		<p>La flora característica de Tacuarembó incluye la vegetación de bosques de quebradas, donde es común el luehea (o candelero), y especies de bosques ribereños como la Acacia caven (espinillo). También se encuentran especies arbóreas adaptadas a los ambientes serranos, como el canelón (Myrsine laetevirens). </p>
+
+	</div>
+	<div id="contenido3"> 
+		<h1>HISTORIA</h1>
+		<div  class="imagen_tipo" id="imagen_historia">
+		</div>
+		<p>Tacuarembó fue fundado como Villa de San Fructuoso en 1831 por Bernabé Rivera y se convirtió en ciudad en 1912. Su nombre actual proviene del guaraní, "lugar de cañaverales". Históricamente, la región estuvo habitada por grupos indígenas y luego se convirtió en un centro para la cultura gaucha, lo que se celebra en la Fiesta de la Patria Gaucha. </p>
+
+	</div>
+	<div id="contenido4"> 
+		<h1>INTERESANTE</h1>
+		<div  class="imagen_tipo" id="imagen_interesante">
+		</div>
+		<p>Tacuarembó es el departamento más grande de Uruguay, conocido por su vasta extensión territorial y su importancia agropecuaria, forestal y energética. Es un centro cultural con raíces indígenas y gauchas, que incluyen el Museo del Indio, y es el principal productor de ganado vacuno y equino del país. Además, se destaca por sus plantaciones forestales y por ser líder en la incorporación de energías renovables no convencionales, aportando una parte significativa de la energía eléctrica del país. </p>
+
+	</div>
+
+	</aside>
+	<footer>
+		<h1>The Web Factory <br> Montevideo, Uruguay.</h1>
+	</footer>
+
+
+	<script>
+		function mouseOver(area) {
+		  if (area=="area1") {
+		  document.getElementById("lugar1").style.display = "block";
+		  }
+		  if (area=="area2") {
+		  document.getElementById("lugar2").style.display = "block";
+		  }
+		}
+
+		function mouseOut(area) {
+		  if (area=="area1") {
+		  document.getElementById("lugar1").style.display = "none";
+		  }
+		  if (area=="area2") {
+		  document.getElementById("lugar2").style.display = "none";
+		  }
+		}
+
+		function encendido(boton){
+			if (boton=="prende"){
+		 		document.getElementById("contenido1").style.display = "block";
+  	 		    document.getElementById("contenido2").style.display = "block";
+
+			}
+			if (boton=="apaga") {
+	 			document.getElementById("contenido1").style.display = "none";
+  	 		    document.getElementById("contenido2").style.display = "none";
+			}
+		}
+
+
+
+		window.addEventListener('resize', posicionarArea);
+
+function posicionarArea() {
+  const mapa = document.getElementById('contenedor');
+  const area = document.getElementById('area1');
+  const ancho = mapa.offsetWidth;
+  const alto = mapa.offsetHeight;
+  
+  // Coordenadas relativas (ejemplo: Tbo está en 0.40, 0.10 del mapa)
+  const x = 0.345;
+  const y = 0.20;
+  
+  area.style.left = (x * ancho) + 'px';
+  area.style.top = (y * alto) + 'px';
+}
+posicionarArea();
+	</script>
+</body>
+</html>
