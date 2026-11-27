@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Condiment&family=Courgette&family=Jersey+20&family=Jersey+25&display=swap" rel="stylesheet">
+	<style type="text/css">
+		#contenedor2{
+			width: 50%;
+			height: 400px;
+			background-color: orange;
+			background-image: url("base_robot.png");
+			background-position: center;
+			background-repeat: no-repeat;
+			background-size: 100%;
+			position: relative;
+			margin: auto;
+			margin-top: 20px;
+			border-radius: 10px;
+		}
+		#area1{
+			width: 210px;
+			height: 240px;
+			position: absolute;
+			top: 18%;
+		    right: 1%;
+			background-color: lightblue;
+			opacity: 0.2;
+			border-radius: 10px;
+			cursor: pointer;
+		}
+		#area2{
+			width: 130px;
+			height: 240px;
+			position: absolute;
+			top: 18%;
+		    left: 1%;
+			background-color: lightblue;
+			opacity: 0.2;
+			border-radius: 10px;
+			cursor: pointer;
+		}
+
+		#contenido1{
+			width: 200px;
+			position: absolute;
+			top: 30%;
+		    right: 5%;
+			background-color: grey;
+			display:none;
+			border: 2px solid orange;
+			border-radius: 10px;
+
+		}
+		#contenido2{
+			width: 200px;
+			position: absolute;
+			top: 30%;
+		    left: 5%;
+			background-color: purple;
+			color: white;
+			display:none;
+			border: 2px solid orange;
+			border-radius: 10px;
+
+		}
+		h1{
+			font-family: "Jersey 25", sans-serif;
+  			font-weight: 400;
+  			font-style: normal;
+  			padding: 10px;
+		}
+		p{
+			font-family: "Condiment";
+  			font-weight: 400;
+  			font-style: normal;
+  			padding: 0px 10px 10px 10px;
+		}
+		.centrar {
+		  text-align: center;
+		  position: absolute;
+		  top: 50%;
+		  left: 50%;
+		  transform: translate(-50%, -50%);
+		  color: white;
+		}
+	</style>
+</head>
+<body>
+
+	<div id="contenedor2">
+		<div id="area1" onmouseover="mouseOver(1)" onmouseout="mouseOut(1)">
+		
+		</div>
+		<div id="area2" onmouseover="mouseOver(2)" onmouseout="mouseOut(2)">
+		
+		</div>
+	</div>
+
+	<div id="contenido1"> 
+		<h1>Robot Autónomo</h1>
+		<p>Robots autónomos es un termino que se utiliza para definir a todos los robots que tienen la capacidad de realizar la tarea para la que han sido concebidos sin la intervención de un ser humano.</p>
+
+	</div>
+		<div id="contenido2"> 
+		<h1>Robot Interactivo</h1>
+		<p>Robots interactivos es un termino que se utiliza para definir a todos los robots que tienen la capacidad de realizar la tarea para la que han sido concebidos sin la intervención de un ser humano.</p>
+
+	</div>
+	<script>
+		function mouseOver(area) {
+		  if (area==1) {
+		  document.getElementById("contenido1").style.display = "block";
+		  }
+		  if (area==2) {
+		  document.getElementById("contenido2").style.display = "block";
+		  }
+		}
+
+		function mouseOut(area) {
+		  if (area==1) {
+		  document.getElementById("contenido1").style.display = "none";
+		  }
+		  if (area==2) {
+		  document.getElementById("contenido2").style.display = "none";
+		  }
+		}
+	</script>
+</body>
+</html>
