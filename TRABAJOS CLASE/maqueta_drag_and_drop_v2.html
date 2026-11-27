@@ -1,0 +1,562 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+	*{
+		margin:0px;
+		padding: 0px;
+	}
+	html, body{
+		height: 100%;
+		font-family: 'Open Sans', sans-serif;
+		text-align: center;
+		box-sizing: border-box;
+		background-color: #333;
+	}
+	h2{
+		font-family: 'Rajdhani', sans-serif;
+		padding: 5px;
+		color: white;
+	}
+			/*----------estilos comunes---------*/
+		h2{
+		       text-align: center;
+		       color: #5FD2E1;
+		    }
+		#titulo_proyecto{
+		      width: 100%;
+		      background-color: #666;
+		      height: 70px;
+		      line-height: 70px;
+		    }
+		/*-----------------------------------*/
+	#contenedor{
+		width: 80%;
+		height: 90%;
+		background-color: #C884F0;
+		position: relative;
+		margin: auto;
+		border: 2px solid #333;
+		margin-top: 5px;
+	}
+	/*----------- DIV ORIGEN--------*/
+	#drag1 {
+	  width: 140px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 23%;
+	  left: 5%;
+	  background-color: #FF0000;
+	  opacity: 1;
+	  cursor: pointer;
+	  font-size: 18px;
+	}
+	/*----------- DIV DESTINO--------*/
+	#destino1, #etapa1 {
+	  width: 120px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 23%;
+	  left: 32%;
+	  background-color: grey;
+	}
+	/*----------- DIV CONTENIDO 1--------*/
+	#contenido1 {
+	  width: 180px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 23%;
+	  left: 62%;
+	  background-color: #FF0000;
+	  display: none;
+	}
+
+	#etapa1{
+		background-color: #FF0000;
+		display: none;
+	}
+
+	.contenidos{
+		font-size: 10px;
+		padding, margin: 0px;
+		text-align: left;
+	}
+
+	/*----------etapa diseño------------*/
+
+
+	/*----------- DIV ORIGEN--------*/
+	#drag2 {
+	  width: 140px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 37%;
+	  left: 5%;
+	  background-color: #F5F451;
+	  cursor: pointer;
+	  font-size: 18px;
+	}
+	/*----------- DIV DESTINO--------*/
+	#destino2, #etapa2 {
+	  width: 120px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 37%;
+	  left: 32%;
+	  background-color: grey;
+	  opacity: 1;
+	}
+	/*----------- DIV CONTENIDO 1--------*/
+	#contenido2 {
+	  width: 180px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 37%;
+	  left: 62%;
+	  background-color: #EBE64D;
+	  display: none;
+	}
+
+	#etapa2{
+		background-color: #F5F451;
+		display: none;
+	}
+
+
+/*----------etapa DESARROLLO------------*/
+
+
+	/*----------- DIV ORIGEN--------*/
+	#drag3 {
+	  width: 140px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 51%;
+	  left: 5%;
+	  background-color: #BBF451;
+	  cursor: pointer;
+	  font-size: 18px;
+	}
+	/*----------- DIV DESTINO--------*/
+	#destino3, #etapa3 {
+	  width: 120px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 51%;
+	  left: 32%;
+	  background-color: grey;
+	  opacity: 1;
+	}
+	/*----------- DIV CONTENIDO 3--------*/
+	#contenido3 {
+	  width: 180px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 51%;
+	  left: 62%;
+	  background-color: #BBEE4D;
+	  display: none;
+	}
+
+	#etapa3{
+		background-color: #BBF451;
+		display: none;
+	}
+
+	/*----------etapa TESTING------------*/
+
+
+	/*----------- DIV ORIGEN--------*/
+	#drag4 {
+	  width: 140px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 66%;
+	  left: 5%;
+	  background-color: #0022ff;
+	  cursor: pointer;
+	  font-size: 18px;
+	}
+	/*----------- DIV DESTINO--------*/
+	#destino4, #etapa4 {
+	  width: 120px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 66%;
+	  left: 32%;
+	  background-color: grey;
+	  opacity: 1;
+	}
+	/*----------- DIV CONTENIDO 1--------*/
+	#contenido4 {
+	  width: 180px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 66%;
+	  left: 62%;
+	  background-color: #0022ff;
+	  display: none;
+	}
+
+	#etapa4{
+		background-color: #0022ff;
+		display: none;
+	}
+
+/*----------etapa LANZAMIENTO------------*/
+
+
+	/*----------- DIV ORIGEN--------*/
+	#drag5 {
+	  width: 140px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 80%;
+	  left: 5%;
+	  background-color: violet;
+	  cursor: pointer;
+	  font-size: 18px;
+	}
+	/*----------- DIV DESTINO--------*/
+	#destino5, #etapa5 {
+	  width: 120px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 80%;
+	  left: 32%;
+	  background-color: grey;
+	  opacity: 1;
+	}
+	/*----------- DIV CONTENIDO 1--------*/
+	#contenido5 {
+	  width: 180px;
+	  height: 50px;
+	  padding: 3px;
+	  border: 2px solid #000;
+	  position: absolute;
+	  top: 80%;
+	  left: 62%;
+	  background-color: violet;
+	  display: none;
+	}
+
+	#etapa5{
+		background-color: violet;
+		display: none;
+	}
+	/*---------las 3 posiciones de tarjetas: inicio, destino y contenidos---*/
+
+	#inicio{
+		position: absolute;
+	  	top: 10%;
+	  	left: 11%;
+	}
+
+	#destino{
+		position: absolute;
+	  	top: 10%;
+	  	left: 38%;
+	}
+	#contenidos{
+		position: absolute;
+	  	top: 10%;
+	  	left: 69%;
+	}
+
+	.tarjeta{
+		line-height: 50px;
+	}
+	/*------ZONA DE MENSAJES--------*/
+	#mensajes{
+		width: 80%;
+		height: 20px;
+		background-color: #111;
+		color: white;
+		position: absolute;
+  	bottom: 3px;
+  	left:10%;
+  	border: 2px solid lightgrey;
+  	padding: 10px;
+  	font-family: 'Open Sans', sans-serif;
+  	font-size: 12px;
+  	font-weight: normal;
+	}
+
+
+	#reset{
+		  position: absolute;
+	  	top: 3%;
+	  	left: 3%;
+	  	font-size: 10px;
+	  	font-weight: bold;
+	  	color: white;
+	  	padding:8px;
+	  	background-color: #333;
+	  	border-radius: 8px;
+	  	cursor: pointer;
+	}
+	/*----------estilos comunes---------*/
+h2{
+       text-align: center;
+       color: #5FD2E1;
+    }
+#titulo_proyecto2{
+      width: 100%;
+      background-color: #666;
+      height: 70px;
+      line-height: 70px;
+    }
+/*-----------------------------------*/
+</style>
+
+
+</head>
+<body>
+
+<div id="titulo_proyecto2"> <h2>Infografía "Web Process" Drag and Drop</h2></div>
+<div id="contenedor">
+
+	<div id="reset" onclick="resetear()" ><p>RESET</p></div>
+
+	<div id="inicio"><p>Inicio</p></div>
+	<div id="destino"><p>Destino</p></div>
+	<div id="contenidos"><p>Contenidos</p></div>
+
+	<div id="drag1" class="tarjeta" draggable="true" ondragstart="drag(event,this.id)">
+		<p>ANÁLISIS</p>
+	</div>
+
+	<div id="destino1" class="tarjeta" ondrop="drop(event,this.id)" ondragover="allowDrop(event)">
+		<p>?</p>
+	</div>
+
+	<div id="etapa1" class="tarjeta"><p>ANÁLISIS</p></div>
+
+	<div id="contenido1"> 
+		<p class="contenidos">Idea inicial</p>
+		<p class="contenidos">Entrevistas</p>
+		<p class="contenidos">Especificación de requerimientos</p>
+	</div>
+
+	<div id="drag2" class="tarjeta" draggable="true" ondragstart="drag(event,this.id)">
+		<p>DISEÑO</p>
+	</div>
+
+	<div id="destino2" class="tarjeta" ondrop="drop(event,this.id)" ondragover="allowDrop(event)">
+		<p>?</p>
+	</div>
+
+	<div id="etapa2" class="tarjeta"><p>DISEÑO</p></div>
+
+	<div id="contenido2"> 
+		<p class="contenidos">Wireframe</p>
+		<p class="contenidos">Mockup</p>
+		<p class="contenidos">Prototipo</p>
+	</div>
+
+
+
+	<div id="drag3" class="tarjeta" draggable="true" ondragstart="drag(event,this.id)">
+		<p>DESARROLLO</p>
+	</div>
+
+	<div id="destino3" class="tarjeta" ondrop="drop(event,this.id)" ondragover="allowDrop(event)">
+		<p>?</p>
+	</div>
+
+	<div id="etapa3" class="tarjeta"><p>DESARROLLO</p></div>
+
+	<div id="contenido3"> 
+		<p class="contenidos">Maquetación Frontend</p>
+		<p class="contenidos">Base de Datos</p>
+		<p class="contenidos">Backend</p>
+	</div>
+
+<div id="drag4" class="tarjeta" draggable="true" ondragstart="drag(event,this.id)">
+		<p>TESTING</p>
+	</div>
+
+	<div id="destino4" class="tarjeta" ondrop="drop(event,this.id)" ondragover="allowDrop(event)">
+		<p>?</p>
+	</div>
+
+	<div id="etapa4" class="tarjeta"><p>DESARROLLO</p></div>
+
+	<div id="contenido4"> 
+		<p class="contenidos">Maquetación Frontend</p>
+		<p class="contenidos">Base de Datos</p>
+		<p class="contenidos">Backend</p>
+	</div>
+
+
+<div id="drag5" class="tarjeta" draggable="true" ondragstart="drag(event,this.id)">
+		<p>LANZAMIENTO</p>
+	</div>
+
+	<div id="destino5" class="tarjeta" ondrop="drop(event,this.id)" ondragover="allowDrop(event)">
+		<p>?</p>
+	</div>
+
+	<div id="etapa5" class="tarjeta"><p>LANZAMIENTO</p></div>
+
+	<div id="contenido5"> 
+		<p class="contenidos">Plan de Marketing</p>
+		<p class="contenidos">SEO</p>
+		<p class="contenidos">Redes Sociales</p>
+	</div>
+
+
+	<div id="mensajes">
+		
+	</div>
+
+</div>
+
+<script>  
+//----------------------comienza el JAVASCRIPT-------//
+
+var w_actual;
+
+
+function escribir(w_texto){
+	document.getElementById('mensajes').innerHTML=w_texto;
+}
+
+function resetear(){
+	escribir("");
+	document.getElementById("etapa1").style.display = "none";
+	document.getElementById("drag1").style.display = "block";
+	document.getElementById("contenido1").style.display = "none";
+	
+	document.getElementById("etapa2").style.display = "none";
+	document.getElementById("drag2").style.display = "block";
+	document.getElementById("contenido2").style.display = "none";
+
+	document.getElementById("etapa3").style.display = "none";
+	document.getElementById("drag3").style.display = "block";
+	document.getElementById("contenido3").style.display = "none";
+
+  document.getElementById("etapa4").style.display = "none";
+	document.getElementById("drag4").style.display = "block";
+	document.getElementById("contenido4").style.display = "none";
+
+	document.getElementById("etapa5").style.display = "none";
+	document.getElementById("drag5").style.display = "block";
+	document.getElementById("contenido5").style.display = "none";
+}
+
+function allowDrop(ev) {
+  ev.preventDefault();
+}
+
+function drag(ev, w_id_drag) {
+  // ev.dataTransfer.setData("text", ev.target.id);
+  w_actual=w_id_drag;
+}
+
+function drop(ev, w_id) {
+  ev.preventDefault();
+  // var data = ev.dataTransfer.getData("text");
+
+  switch(w_id) {
+			  case "destino1":
+			     if (w_actual=="drag1") {
+			     	document.getElementById("etapa1").style.display = "block";
+				  	document.getElementById("drag1").style.display = "none";
+				  	document.getElementById("contenido1").style.display = "block";
+				  	escribir("Correcto. La primera etapa es el Análisis.");
+				  }
+				  else{
+				  	escribir("Lugar destino incorrecto. Acá es el lugar de Análisis.");
+				  }
+			     break;
+			  case "destino2":
+			    if (w_actual=="drag2") {
+			      document.getElementById("etapa2").style.display = "block";
+				    document.getElementById("drag2").style.display = "none";
+				    document.getElementById("contenido2").style.display = "block";
+			      escribir("Correcto. La segunda etapa es el Diseño.");
+				  }
+				  else{
+				  	escribir("Lugar destino incorrecto. Acá es el lugar de Diseño.");
+				  }
+
+			    break;
+			  case "destino3":
+			    if (w_actual=="drag3") {
+			      document.getElementById("etapa3").style.display = "block";
+				  document.getElementById("drag3").style.display = "none";
+				  document.getElementById("contenido3").style.display = "block";
+			      escribir("Correcto. La tercera etapa es el Desarrollo.");
+				  }
+				  else{
+				  	escribir("Lugar destino incorrecto. Acá es el lugar de Desarrollo.");
+				  }
+
+			    break;
+			  case "destino4":
+			    if (w_actual=="drag4") {
+			      document.getElementById("etapa4").style.display = "block";
+				  document.getElementById("drag4").style.display = "none";
+				  document.getElementById("contenido4").style.display = "block";
+			      escribir("Correcto. La cuarta etapa es el Testing.");
+				  }
+				  else{
+				  	escribir("Lugar destino incorrecto. Acá es el lugar de Testing.");
+				  }
+
+			    break;
+
+			  case "destino5":
+			    if (w_actual=="drag5") {
+			      document.getElementById("etapa5").style.display = "block";
+				  	document.getElementById("drag5").style.display = "none";
+				  	document.getElementById("contenido5").style.display = "block";
+			      escribir("Correcto. La quinta etapa es el Lanzamiento.");
+				  }
+				  else{
+				  	escribir("Lugar destino incorrecto. Acá es el lugar de Lanzamiento.");
+				  }
+
+			    break;
+			  default:
+			    // code block
+			}
+}
+//----------------------TERMINA el JAVASCRIPT-------//
+</script>
+</body>
+</html>
