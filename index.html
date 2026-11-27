@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FORMA Studio | Diseño digital</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+/* Galería FORMA Studio: sustituye las tarjetas de demostración */
+#trabajos .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+#trabajos .project-clean{padding:0;overflow:hidden;border:1px solid #e9e9e9;background:#fff;border-radius:5px;box-shadow:none;display:flex;flex-direction:column}
+#trabajos .project-image{width:100%;height:205px;object-fit:cover;display:block;background:#f3f3f3}
+#trabajos .project-body{padding:22px;display:flex;flex-direction:column;flex:1}
+#trabajos .project-kicker{font-size:10px;letter-spacing:1.6px;font-weight:700;color:#777;margin:0 0 9px}
+#trabajos .project-body h3{margin:0 0 10px;font-size:20px;line-height:1.25}
+#trabajos .project-body>p:not(.project-kicker){font-size:14px;line-height:1.6;color:#626262;margin:0 0 20px}
+#trabajos .project-link{display:inline-block;align-self:flex-start;margin-top:auto;background:#171717;color:#fff;padding:12px 17px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.7px;border-radius:2px}
+#trabajos .project-link:hover{background:#444;color:#fff}
+@media(max-width:850px){#trabajos .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#trabajos .gallery{grid-template-columns:1fr}}
+.chess-card-image{height:205px;background:#e7e6e0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#171717}.chess-card-image span{font-size:38px;letter-spacing:12px}.chess-card-image strong{font-size:24px;letter-spacing:5px}.chess-embed{width:100%;height:740px;border:1px solid #ddd;background:#faf9f6;border-radius:4px}@media(max-width:650px){.chess-embed{height:840px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="#inicio">F<span>.</span> <small>FORMA Studio</small></a><nav><a href="#inicio">Inicio</a><a href="#identidad">Identidad</a><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#ajedrez">Ajedrez</a><a href="#contacto">Contacto</a></nav></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap"><p class="eyebrow">ESTUDIO DE DISEÑO DIGITAL</p><h1>Diseñamos experiencias que conectan.</h1><p>Ideas claras, diseño funcional y experiencias digitales con identidad.</p><a class="cta" href="#identidad">CONOCENOS</a></div></section>
+<section class="section" id="identidad"><div class="wrap"><p class="eyebrow">QUIÉNES SOMOS</p><h2>Identidad</h2><div class="two"><div class="visual"><div class="monogram">F.</div><span>FORMA STUDIO<br><small>Diseño digital</small></span></div><div><p>En FORMA Studio creemos que el diseño digital va más allá de lo visual. Combinamos creatividad, estrategia y tecnología para crear experiencias intuitivas.</p><p>Diseñamos sitios web e interfaces que comunican con claridad y conectan marcas con personas.</p></div></div></div></section>
+<section class="section soft" id="servicios"><div class="wrap"><p class="eyebrow">QUÉ HACEMOS</p><h2>Servicios y proceso</h2><p class="intro">Cada proyecto comienza escuchando una necesidad y termina con una solución probada y funcional.</p><div class="steps"><article><b>01</b><h3>Investigar</h3><p>Definimos objetivos, público y necesidades.</p></article><article><b>02</b><h3>Diseñar</h3><p>Organizamos contenidos y creamos interfaces claras.</p></article><article><b>03</b><h3>Desarrollar</h3><p>Construimos experiencias con HTML, CSS y JavaScript.</p></article><article><b>04</b><h3>Probar</h3><p>Revisamos navegación, interacción y presentación.</p></article></div></div></section>
+<section class="section" id="trabajos"><div class="wrap"><p class="eyebrow">EXPLORACIÓN DIGITAL</p><h2>Trabajos</h2><p class="intro">Selección de ejercicios interactivos desarrollados en el curso a partir de materiales proporcionados por el docente.</p><div class="filters"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="interaccion">Infografías</button><button class="filter" data-filter="diseno">Mapas</button></div><div class="gallery">
+<article class="project project-clean" data-category="interaccion">
+<img class="project-image" src="TRABAJOS CLASE/w3images/serie_inicial.jpg" alt="Vista previa de Infografía interactiva inicial" loading="lazy">
+<div class="project-body"><p class="project-kicker">EJERCICIO DEL CURSO</p><h3>Infografía interactiva inicial</h3><p>Ejercicio introductorio de interacción web.</p><a class="project-link" href="TRABAJOS CLASE/info_inicial.html" target="_blank" rel="noopener">VER TRABAJO ↗</a></div>
+</article>
+<article class="project project-clean" data-category="interaccion">
+<img class="project-image" src="TRABAJOS CLASE/w3images/info_ux_ui.jpg" alt="Vista previa de Infografía interactiva UX/UI" loading="lazy">
+<div class="project-body"><p class="project-kicker">EJERCICIO DEL CURSO</p><h3>Infografía interactiva UX/UI</h3><p>Exploración de conceptos de experiencia e interfaz de usuario.</p><a class="project-link" href="TRABAJOS CLASE/info_ux_ui/info_interactiva.html" target="_blank" rel="noopener">VER TRABAJO ↗</a></div>
+</article>
+<article class="project project-clean" data-category="interaccion">
+<img class="project-image" src="TRABAJOS CLASE/w3images/info_dth_over_600.jpg" alt="Vista previa de Infografía Design Thinking" loading="lazy">
+<div class="project-body"><p class="project-kicker">EJERCICIO DEL CURSO</p><h3>Infografía Design Thinking</h3><p>Contenido interactivo sobre el proceso de Design Thinking.</p><a class="project-link" href="TRABAJOS CLASE/info_design_thinking_mouseover/info_design_thinking.html" target="_blank" rel="noopener">VER TRABAJO ↗</a></div>
+</article>
+<article class="project project-clean" data-category="interaccion">
+<img class="project-image" src="TRABAJOS CLASE/w3images/designthinking_draganddrop.jpg" alt="Vista previa de Infografía Drag and Drop" loading="lazy">
+<div class="project-body"><p class="project-kicker">EJERCICIO DEL CURSO</p><h3>Infografía Drag and Drop</h3><p>Actividad interactiva de arrastrar y soltar.</p><a class="project-link" href="TRABAJOS CLASE/maqueta_drag_and_drop_v2.html" target="_blank" rel="noopener">VER TRABAJO ↗</a></div>
+</article>
+<article class="project project-clean" data-category="diseno">
+<img class="project-image" src="TRABAJOS CLASE/w3images/i_mapa.jpg" alt="Vista previa de Mapa interactivo" loading="lazy">
+<div class="project-body"><p class="project-kicker">EJERCICIO DEL CURSO</p><h3>Mapa interactivo</h3><p>Exploración de información mediante un mapa.</p><a class="project-link" href="TRABAJOS CLASE/i_mapa/mapa_responsive_4.html" target="_blank" rel="noopener">VER TRABAJO ↗</a></div>
+</article>
+<article class="project project-clean" data-category="diseno">
+<img class="project-image" src="TRABAJOS CLASE/w3images/mapa_artigas.jpg" alt="Vista previa de Mapa interactivo de Artigas" loading="lazy">
+<div class="project-body"><p class="project-kicker">EJERCICIO DEL CURSO</p><h3>Mapa interactivo de Artigas</h3><p>Mapa con contenidos y puntos de interés.</p><a class="project-link" href="TRABAJOS CLASE/mapa_artigas/mapa_responsive_3.html" target="_blank" rel="noopener">VER TRABAJO ↗</a></div>
+</article>
+<article class="project project-clean" data-category="interaccion">
+<img class="project-image" src="imagenes/ajedrez_ilustracion.svg" alt="Ilustración de piezas de ajedrez" loading="lazy">
+<div class="project-body"><p class="project-kicker">ENTREGA 2 · INFOGRAFÍA ORIGINAL</p><h3>El juego del ajedrez</h3><p>Conocé las piezas, explorá sus movimientos y respondé un desafío interactivo.</p><a class="project-link" href="infografia_ajedrez.html" target="_blank" rel="noopener">VER INFOGRAFÍA ↗</a></div>
+</article>
+</div></div></section>
+<section class="section soft" id="ajedrez"><div class="wrap"><p class="eyebrow">ENTREGA 2 · INFOGRAFÍA INTERACTIVA</p><h2>El juego del ajedrez</h2><p class="intro">Explorá cómo se mueven las piezas y poné a prueba tus conocimientos. Seleccioná una pieza dentro de la infografía.</p><iframe class="chess-embed" src="infografia_ajedrez.html" title="Infografía interactiva sobre el juego del ajedrez" loading="lazy"></iframe><p><a class="project-link" href="infografia_ajedrez.html" target="_blank" rel="noopener">ABRIR INFOGRAFÍA EN OTRA PESTAÑA ↗</a></p></div></section>
+<section class="section soft" id="contacto"><div class="wrap"><p class="eyebrow">HABLEMOS</p><h2>Contacto</h2><div class="two contact"><div><h3>Contanos tu idea</h3><p>¿Tenés un proyecto en mente? Contanos qué necesitás y empecemos a darle forma a tus ideas.</p><form id="contact-form"><label>Nombre<input name="nombre" required placeholder="Tu nombre"></label><label>Correo electrónico<input type="email" name="email" required placeholder="tu@email.com"></label><label>Mensaje<textarea name="mensaje" rows="5" required placeholder="Tu mensaje"></textarea></label><button class="cta" type="submit">ENVIAR</button><p id="form-status" role="status"></p></form></div><div><h3>Dónde estamos</h3><p>Conocé nuestra ubicación y descubrí desde dónde damos forma a nuevas ideas</p><iframe title="Mapa de Montevideo" src="https://www.google.com/maps?q=Montevideo%2C%20Uruguay&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></div></section>
+</main><footer>© 2026 FORMA Studio · Proyecto académico de diseño web</footer>
+<script src="script.js"></script>
+</body></html>
