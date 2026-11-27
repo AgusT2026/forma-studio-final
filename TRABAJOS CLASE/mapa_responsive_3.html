@@ -14,50 +14,47 @@
 	<script>
 		$(document).ready(function(){
 
-		$("#c1").on({
-		  mouseenter: function(){
-		    $("#contenido1").show();
-		    $("#contenido_base").hide();
-		  },
-		  mouseleave: function(){
-		    $("#contenido1").hide();
-		    $("#contenido_base").show();
-		  }
-		});
+			$("#c1").on({
+			  mouseenter: function(){
+			    $("#contenido1").show();
+			    $("#contenido_base").hide();
+			  },
+			  mouseleave: function(){
+			    $("#contenido1").hide();
+			    $("#contenido_base").show();
+			  }
+			});
 
-		$("#c2").on({
-		  mouseenter: function(){
-		    $("#contenido2").show();
-		    $("#contenido_base").hide();
-		  },
-		  mouseleave: function(){
-		    $("#contenido2").hide();
-		    $("#contenido_base").show();
-		  }
-		});
-		$("#c3").on({
-		  mouseenter: function(){
-		    $("#contenido3").show();
-		    $("#contenido_base").hide();
-		  },
-		  mouseleave: function(){
-		    $("#contenido3").hide();
-		    $("#contenido_base").show();
-		  }
-		});
-		$("#c4").on({
-		  mouseenter: function(){
-		    $("#contenido4").show();
-		    $("#contenido_base").hide();		    
-		  },
-		  mouseleave: function(){
-		    $("#contenido4").hide();
-		    $("#contenido_base").show();
-		  }
-		});
-
-		
-		  
+			$("#c2").on({
+			  mouseenter: function(){
+			    $("#contenido2").show();
+			    $("#contenido_base").hide();
+			  },
+			  mouseleave: function(){
+			    $("#contenido2").hide();
+			    $("#contenido_base").show();
+			  }
+			});
+			$("#c3").on({
+			  mouseenter: function(){
+			    $("#contenido3").show();
+			    $("#contenido_base").hide();
+			  },
+			  mouseleave: function(){
+			    $("#contenido3").hide();
+			    $("#contenido_base").show();
+			  }
+			});
+			$("#c4").on({
+			  mouseenter: function(){
+			    $("#contenido4").show();
+			    $("#contenido_base").hide();		    
+			  },
+			  mouseleave: function(){
+			    $("#contenido4").hide();
+			    $("#contenido_base").show();
+			  }
+			});
 		});
 
 	</script>
@@ -111,12 +108,11 @@
 			width: 90%;
 			height: 90%;
 			background-color: purple;
-			background-image: url("mapa1.jpg");
+			background-image: url("artigas.jpg");
 			background-position: center;
 			background-repeat: no-repeat;
-			background-size: cover;
- 			/*  background-size: 100%;    
- 			background-size: contain;*/
+			background-size: 100%;
+ 			/*  background-size: cover;    */
 			position: relative;
 			margin: auto;
 			margin-top: 20px;
@@ -126,9 +122,10 @@
 			width: 40px;
 			height: 40px;
 			position: absolute;
-			
-			background-color: red;
-			opacity: 0.7;
+			top: 13%;
+		    left: 64%;
+			background-color: orange;
+			opacity: 0.8;
 			border-radius: 50px;
 			cursor: pointer;
 		}
@@ -136,14 +133,23 @@
 			width: 40px;
 			height: 40px;
 			position: absolute;
-			bottom: 5%;
-		    left: 39%;
+			top: 0%;
+		    left: 16%;
 			background-color: orange;
 			opacity: 0.8;
 			border-radius: 50px;
 			cursor: pointer;
+			z-index: 2;
 		}
 
+
+
+	/*----------TARJETAS  DE CONTENIDO-------------*/
+
+		@keyframes myAnimation {
+		  from {opacity: 0;}
+		  to {opacity: 1;}
+		}
 
 		#contenido_base{
 			width: 90%;
@@ -153,23 +159,30 @@
 			background-color: #444;
 			border-radius: 10px;
 			color: white;
-			overflow: auto;
-
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 		}
+
 		#contenido_base h1{
-			color: whitesmoke;
+			color: white;
 		}
-
+		#contenido_base img{
+			width: 50%;
+			display: block;
+			margin: auto;
+			margin-top: 15px;
+		}
 		#contenido1{
 			width: 90%;
 			height: 90%;
 			margin: auto;
 			margin-top: 20px;
-			background-color: orange;
+			background-color: #661A32;
 			display:none;
 			border-radius: 10px;
-			overflow: auto;
-
+			color: white;
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 		}
 
 		.imagen_tipo{
@@ -189,21 +202,22 @@
 			background-image: url("flora1.jpg");
 		}
 		#imagen_historia{
-			background-image: url("historia1.jpg");
+			background-image: url("canadeazucar.jpg");
 		}
 		#imagen_interesante{
-			background-image: url("interesante1.jpg");
+			background-image: url("piedrasartigas.jpg");
 		}
 		#contenido2{
 			width: 90%;
 			height: 90%;
 			margin: auto;
 			margin-top: 20px;
-			background-color: lightgreen;
-			color: green;
+			background-color: #1A2D66;
+			color: white;
 			display:none;
 			border-radius: 10px;
-
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 		}
 
 		#contenido3{
@@ -211,47 +225,53 @@
 			height: 90%;
 			margin: auto;
 			margin-top: 20px;
-			background-color: lightcoral;
-			color: purple;
+			background-color: #106619;
+			color: white;
 			display:none;
 			border-radius: 10px;
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 		}
 
 		#contenido4{
 			width: 90%;
 			height: 90%;
 			margin: auto;
-			margin-top: 20px;
-			background-color: #8866D4;
+			margin-top: 20px; 
+			background-color: #66511A;
 			color: white;
 			display:none;
 			border-radius: 10px;
-
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 		}
 
 		#lugar1{
-			width: 40%;
+			width: 30%;
 			position: absolute;
-			top: 20%;
-		    left: 50%;
-			background-color: lightskyblue;
-			color:black;
+			top: 24%;
+		    left: 55%;
+			background-color: #99710C;
+			color:white;
 			display:none;
 			border: 1px solid orange;
 			border-radius: 10px;
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 		}
 
 		#lugar2{
-			width: 40%;
+			width: 25%;
 			position: absolute;
-			bottom: 5%;
-		    left: 50%;
-			background-color: lightskyblue;
+			top: 12%;
+		    left: 2%;
+			background-color: #99710C;
 			color: white;
 			display:none;
-			color:black;
 			border: 1px solid orange;
 			border-radius: 10px;
+			animation-name: myAnimation;
+  			animation-duration: 1s;
 
 		}
 		#prende{
@@ -297,7 +317,7 @@
   			font-style: normal;
   			padding: 10px;
   			text-align: center;
-  			color:#333;
+  			color: white;
 		}
 		p{
 			font-size: 12px;
@@ -349,6 +369,7 @@
 			margin:auto;
 			border: 1px solid #ccc;
 			background-color: #333;
+			z-index: 11;
 		}
 		.cuadritos{
 			width: 70px;
@@ -358,20 +379,20 @@
 		}
 
 		#c1{
-			background-color: orange;
+			background-color: #661A32;
 		}
 
 		#c2{
-			background-color: lightgreen;
+			background-color: #1A2D66;
 		}
 
 		#c3{
-			background-color: lightpink;
+			background-color: #106619;
 		}
 
 		#c4{
 
-			background-color: #8866D4;
+			background-color: #66511A;
 		}
 
 		#cuadros p{
@@ -381,14 +402,15 @@
 			padding: 1px;
 			line-height: 20px;
 			text-align: center;
+			color: white;
 		}
 
-		/*--------------------REGLAS DE MEDIOS-------------------*/
+	/*--------------------REGLAS DE MEDIOS-------------------*/
 		@media screen and (max-width: 940px) {
 				p{ font-size: 12px; }
 				h1{ font-size: 20px; }
 				#prende, #apaga{ font-size: 8px; }
-				section, aside{
+				section, aside{ 
 					width:100%;
 					height: 50%;
 				}
@@ -400,7 +422,16 @@
 				{
 					margin-top: 10px ;
 				}
-
+				#lugar1, #lugar2{
+					width:60%;
+				}
+				#lugar1{
+					left:30%;
+					top: 41%;
+				}
+				#lugar2{
+					top:41%;
+				}
 		}
 
 		@media screen and (max-width: 600px) {
@@ -408,14 +439,20 @@
 				h1{ font-size: 18px; }
 				#prende, #apaga{ font-size: 6px; }
 
+				#lugar1, #lugar2{
+					width:70%;
+				}
+				#lugar1{
+					left:20%;
 
+				}
 		}
 	</style>
 </head>
 <body>
 
 	<header>
-		<h1>MAPA INTERACTIVO</h1>
+		<h1>ARTIGAS - MAPA INTERACTIVO</h1>
 		
 	</header>
 	<section>		
@@ -428,13 +465,6 @@
 				<div id="c4" class="cuadritos"><p>INTERESANTE</p></div>
 			</div>
 
-			<div id="prende" class="tooltip" onclick="encendido(this.id)">ON
-			<span class="tooltiptext">Prende</span></div>
-
-
-			<div id="apaga"  class="tooltip" onclick="encendido(this.id)">OFF
-			<span class="tooltiptext">Apaga</span></div>
-
 			<div id="area1" onmouseover="mouseOver(this.id)" onmouseout="mouseOut(this.id)">
 			
 			</div>
@@ -442,12 +472,12 @@
 			
 			</div>
 			<div id="lugar1"> 
-				<h1>Tacuarembó</h1>
-				<p>Tacuarembó es una ciudad de Uruguay, capital del departamento del mismo nombre, conocida por ser un centro comercial y cultural de la región, con una economía basada en la ganadería, la forestación y la producción energética renovable. Se encuentra a orillas del río Tacuarembó Chico y se caracteriza por su herencia gaucha e indígena, lo que se refleja en su rica cultura. </p>
+				<h1>Artigas</h1>
+				<p>Artigas es una ciudad de Uruguay, capital del departamento del mismo nombre, conocida por ser un centro comercial y cultural de la región, con una economía basada en la ganadería, la forestación y la producción energética renovable. Se caracteriza por su herencia gaucha e indígena, lo que se refleja en su rica cultura. </p>
 			</div>
 			<div id="lugar2"> 
-				<h1>San Gregorio de Polanco</h1>
-				<p>San Gregorio de Polanco es una ciudad balnearia uruguaya del departamento de Tacuarembó, conocida como la "Península Dorada" por sus playas de arena sobre el Río Negro. Es famosa por ser la sede del primer Museo Abierto de Artes Visuales de Latinoamérica, que exhibe murales en las paredes de la ciudad. </p>
+				<h1>Bella Unión</h1>
+				<p>Bella Unión es una ciudad  uruguaya del departamento de Artigas, conocida por su explotación de caña de azúcar. Es famosa por ser la sede del primer Museo Abierto de Artes Visuales de Latinoamérica, que exhibe murales en las paredes de la ciudad. </p>
 			</div>
 		</div>
 
@@ -455,46 +485,43 @@
 
 	<aside>
 		
-	<div id="contenido_base"> 
-		<h1>Interactúa con el mapa.</h1>
+		<div id="contenido_base"> 
+			<h1>Interactúa con el mapa.</h1>
+			<p>Pasa con el mouse sobre los botones y aparecerá la unidad de contenidos correspondiente. Si haces mouse out, sales de la zona del botón, se apaga esa unidad de contenidos. </p>
+			<img src="mano.png">
 
-		
-		<p>Pasa con el mouse sobre los botones y aparecerá la unidad de contenidos correspondiente. Si haces mouse out, sales de la zona del botón, se apaga esa unidad de contenidos. </p>
-
-	</div>
-	<div id="contenido1"> 
-		<h1>FAUNA</h1>
-
-		<div  class="imagen_tipo" id="imagen_fauna">
 		</div>
-		
-		<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
-		<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
-		<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
+		<div id="contenido1"> 
+			<h1>FAUNA</h1>
 
-	</div>
-	<div id="contenido2"> 
-		<h1>FLORA</h1>
-		<div  class="imagen_tipo" id="imagen_flora">
+			<div  class="imagen_tipo" id="imagen_fauna">
+			</div>
+			
+			<p>La fauna de Tacuarembó es variada e incluye mamíferos como el venado de campo, el coatí, el carpincho y el lobito de río. Se pueden encontrar numerosas especies de aves, entre ellas el ñandú, el teru-teru y la calandria. En los ecosistemas locales también habitan reptiles como lagartos y víboras, además de anfibios y peces. </p>
+
 		</div>
+		<div id="contenido2"> 
+			<h1>FLORA</h1>
+			<div  class="imagen_tipo" id="imagen_flora">
+			</div>
 
-		<p>La flora característica de Tacuarembó incluye la vegetación de bosques de quebradas, donde es común el luehea (o candelero), y especies de bosques ribereños como la Acacia caven (espinillo). También se encuentran especies arbóreas adaptadas a los ambientes serranos, como el canelón (Myrsine laetevirens). </p>
+			<p>La flora característica de Tacuarembó incluye la vegetación de bosques de quebradas, donde es común el luehea (o candelero), y especies de bosques ribereños como la Acacia caven (espinillo). También se encuentran especies arbóreas adaptadas a los ambientes serranos, como el canelón (Myrsine laetevirens). </p>
 
-	</div>
-	<div id="contenido3"> 
-		<h1>HISTORIA</h1>
-		<div  class="imagen_tipo" id="imagen_historia">
 		</div>
-		<p>Tacuarembó fue fundado como Villa de San Fructuoso en 1831 por Bernabé Rivera y se convirtió en ciudad en 1912. Su nombre actual proviene del guaraní, "lugar de cañaverales". Históricamente, la región estuvo habitada por grupos indígenas y luego se convirtió en un centro para la cultura gaucha, lo que se celebra en la Fiesta de la Patria Gaucha. </p>
+		<div id="contenido3"> 
+			<h1>HISTORIA</h1>
+			<div  class="imagen_tipo" id="imagen_historia">
+			</div>
+			<p>Tacuarembó fue fundado como Villa de San Fructuoso en 1831 por Bernabé Rivera y se convirtió en ciudad en 1912. Su nombre actual proviene del guaraní, "lugar de cañaverales". Históricamente, la región estuvo habitada por grupos indígenas y luego se convirtió en un centro para la cultura gaucha, lo que se celebra en la Fiesta de la Patria Gaucha. </p>
 
-	</div>
-	<div id="contenido4"> 
-		<h1>INTERESANTE</h1>
-		<div  class="imagen_tipo" id="imagen_interesante">
 		</div>
-		<p>Tacuarembó es el departamento más grande de Uruguay, conocido por su vasta extensión territorial y su importancia agropecuaria, forestal y energética. Es un centro cultural con raíces indígenas y gauchas, que incluyen el Museo del Indio, y es el principal productor de ganado vacuno y equino del país. Además, se destaca por sus plantaciones forestales y por ser líder en la incorporación de energías renovables no convencionales, aportando una parte significativa de la energía eléctrica del país. </p>
+		<div id="contenido4"> 
+			<h1>INTERESANTE</h1>
+			<div  class="imagen_tipo" id="imagen_interesante">
+			</div>
+			<p>Tacuarembó es el departamento más grande de Uruguay, conocido por su vasta extensión territorial y su importancia agropecuaria, forestal y energética. Es un centro cultural con raíces indígenas y gauchas, que incluyen el Museo del Indio, y es el principal productor de ganado vacuno y equino del país. Además, se destaca por sus plantaciones forestales y por ser líder en la incorporación de energías renovables no convencionales, aportando una parte significativa de la energía eléctrica del país. </p>
 
-	</div>
+		</div>
 
 	</aside>
 	<footer>
@@ -521,36 +548,7 @@
 		  }
 		}
 
-		function encendido(boton){
-			if (boton=="prende"){
-		 		document.getElementById("contenido1").style.display = "block";
-  	 		    document.getElementById("contenido2").style.display = "block";
-
-			}
-			if (boton=="apaga") {
-	 			document.getElementById("contenido1").style.display = "none";
-  	 		    document.getElementById("contenido2").style.display = "none";
-			}
-		}
-
-
-
-		window.addEventListener('resize', posicionarArea);
-
-function posicionarArea() {
-  const mapa = document.getElementById('contenedor');
-  const area = document.getElementById('area1');
-  const ancho = mapa.offsetWidth;
-  const alto = mapa.offsetHeight;
-  
-  // Coordenadas relativas (ejemplo: Tbo está en 0.40, 0.10 del mapa)
-  const x = 0.345;
-  const y = 0.20;
-  
-  area.style.left = (x * ancho) + 'px';
-  area.style.top = (y * alto) + 'px';
-}
-posicionarArea();
+		
 	</script>
 </body>
 </html>
